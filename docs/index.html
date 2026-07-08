@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hire an AI Teammate — Agentic Workflows Workshop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="light-theme.css">
+    <script src="theme-toggle.js"></script>
+</head>
+<body>
+    <div style="position:fixed;top:1rem;right:1rem;z-index:1000;display:flex;gap:0.5rem;align-items:center;">
+        <button class="theme-toggle" onclick="toggleTheme()">☀️ Light</button>
+    </div>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">🤖 Hands-On Workshop</div>
+            <h1>Hire an AI Teammate</h1>
+            <p class="hero-subtitle">Use <strong>GitHub Agentic Workflows</strong> (<code>gh aw</code>) to automate real judgment work — triage, summaries, and investigations — right inside GitHub Actions. No servers, no API keys to babysit.</p>
+            <div class="hero-cta">
+                <a href="step.html?step=readme" class="btn btn-primary">🚀 Start Workshop</a>
+                <a href="https://github.com/evgenijrenke/workshop-agentic-workflows-wad2026" class="btn btn-secondary" target="_blank">⭐ GitHub Repo</a>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value">~2h</div>
+                    <div class="stat-label">Duration</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Exercises</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">1</div>
+                    <div class="stat-label">AI Teammate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">What You'll Learn</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Day 1 — Reports</h3>
+                    <p>Bootstrap <code>gh aw</code> and have your agent observe the repo and post a scheduled daily digest issue.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏷️</div>
+                    <h3>Week 1 — Acts</h3>
+                    <p>Let the agent triage and label new issues on event triggers — and meet the security model that makes it safe.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Month 1 — Investigates</h3>
+                    <p>Diagnose failing CI runs with <code>workflow_run</code> triggers, GitHub MCP tools, and log analysis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Trusted — Responds</h3>
+                    <p>Answer on demand with a <code>/research</code> slash command, network allowlists, and <code>web-fetch</code>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="workshop">
+        <div class="container">
+            <h2 class="section-title">Workshop Exercises</h2>
+            <div class="parts-list">
+                <a href="step.html?step=readme" class="part-card">
+                    <div class="part-number">📚</div>
+                    <div class="part-content">
+                        <h3>Workshop Overview</h3>
+                        <p>The story, objectives, and how the agent earns trust</p>
+                    </div>
+                    <span class="part-time">5 min</span>
+                </a>
+                <a href="step.html?step=00-prereqs" class="part-card">
+                    <div class="part-number">00</div>
+                    <div class="part-content">
+                        <h3>Prerequisites &amp; Setup</h3>
+                        <p>Install tooling and seed your repository</p>
+                    </div>
+                    <span class="part-time">15 min</span>
+                </a>
+                <a href="step.html?step=01-daily-digest" class="part-card">
+                    <div class="part-number">01</div>
+                    <div class="part-content">
+                        <h3>Daily Digest</h3>
+                        <p>The agent's first day: workflow anatomy, compile, create-issue, fuzzy scheduling</p>
+                    </div>
+                    <span class="part-time">30 min</span>
+                </a>
+                <a href="step.html?step=02-issue-triage" class="part-card">
+                    <div class="part-number">02</div>
+                    <div class="part-content">
+                        <h3>Issue Triage</h3>
+                        <p>The agent acts: event triggers, add-labels/add-comment, the security model</p>
+                    </div>
+                    <span class="part-time">25 min</span>
+                </a>
+                <a href="step.html?step=03-ci-doctor" class="part-card">
+                    <div class="part-number">03</div>
+                    <div class="part-content">
+                        <h3>CI Doctor</h3>
+                        <p>The agent investigates: workflow_run trigger, GitHub MCP tools, log analysis</p>
+                    </div>
+                    <span class="part-time">25 min</span>
+                </a>
+                <a href="step.html?step=04-chatops-research" class="part-card">
+                    <div class="part-number">04</div>
+                    <div class="part-content">
+                        <h3>ChatOps <code>/research</code></h3>
+                        <p>The agent on command: slash_command trigger, network allowlist, web-fetch</p>
+                    </div>
+                    <span class="part-time">20 min</span>
+                </a>
+                <a href="step.html?step=05-review" class="part-card">
+                    <div class="part-number">05</div>
+                    <div class="part-content">
+                        <h3>Review &amp; Next Steps</h3>
+                        <p>Operating agents: gh aw logs, gh aw audit, cost, guardrails</p>
+                    </div>
+                    <span class="part-time">10 min</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="prereqs">
+        <div class="container">
+            <h2 class="section-title">Prerequisites</h2>
+            <div class="prereqs-grid">
+                <div class="prereq-item">
+                    <span class="prereq-check">✓</span>
+                    <span>GitHub Account + Copilot</span>
+                </div>
+                <div class="prereq-item">
+                    <span class="prereq-check">✓</span>
+                    <span>GitHub CLI (gh)</span>
+                </div>
+                <div class="prereq-item">
+                    <span class="prereq-check">✓</span>
+                    <span>gh aw extension</span>
+                </div>
+                <div class="prereq-item">
+                    <span class="prereq-check">✓</span>
+                    <span>Git + a terminal</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://github.com/evgenijrenke/workshop-agentic-workflows-wad2026" target="_blank">GitHub Repository</a>
+                <a href="https://github.github.com/gh-aw/" target="_blank">gh-aw Docs</a>
+                <a href="https://github.com/github/awesome-copilot" target="_blank">Awesome Copilot</a>
+            </div>
+            <p class="footer-credit">Built with 💜 for the Agentic Workflows Workshop</p>
+        </div>
+    </footer>
+</body>
+</html>

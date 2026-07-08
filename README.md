@@ -2,6 +2,8 @@
 
 Welcome! In this 2-hour hands-on workshop you will use **GitHub Agentic Workflows** (`gh aw`) to automate real judgment work in your repository — triage, summaries, investigations — directly inside GitHub Actions. No servers, no API keys to manage, no pipelines to babysit.
 
+> 🌐 **Prefer a guided web version?** Visit the [published workshop site](https://evgenijrenke.github.io/workshop-agentic-workflows-wad2026/) — the same exercises with a step-by-step viewer, sidebar navigation, and dark/light themes.
+
 ## The Story
 
 You maintain a repository that is drowning in chores: unread issues, unlabeled bug reports, failing CI runs nobody investigates, and questions that wait days for an answer.
@@ -65,6 +67,34 @@ Before attending, please ensure you have:
 
 - **During the workshop**: raise your hand or ask in the chat.
 - **After the workshop**: open an issue in this repository, or check the [official gh-aw docs](https://github.github.com/gh-aw/).
+
+## Workshop Website
+
+This repo ships a static website (in [`docs/`](./docs)) published via **GitHub Pages**:
+
+```
+docs/
+├── index.html        # Landing page
+├── step.html         # Step viewer — renders the root-level exercise markdown at runtime
+├── styles.css        # Landing-page styles
+├── step.css          # Viewer styles
+├── light-theme.css   # Light-theme overrides
+└── theme-toggle.js   # Dark/light theme toggle
+```
+
+The viewer loads each exercise's Markdown live from `raw.githubusercontent.com`, so editing an
+exercise `.md` file updates the site with no rebuild. Deployment is automated by
+[`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) on every push to `main`.
+
+**One-time setup:** enable Pages under **Settings → Pages → Source: GitHub Actions**. The site is
+then served at `https://evgenijrenke.github.io/workshop-agentic-workflows-wad2026/`.
+
+To preview locally, serve the repo root and open `docs/index.html`:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000/docs/
+```
 
 ---
 
